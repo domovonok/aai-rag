@@ -1,0 +1,436 @@
+method,chunk_id,start,end,prefix_tokens,section_tokens
+baseline,0,0,256,0,introduction:63 modules-overview:193
+baseline,1,224,480,0,modules-overview:32 module-path:224
+baseline,2,448,704,0,module-path:256
+baseline,3,672,928,0,module-path:174 versions:82
+baseline,4,896,1152,0,versions:256
+baseline,5,1120,1376,0,versions:256
+baseline,6,1344,1600,0,versions:253 pseudo-versions:3
+baseline,7,1568,1824,0,versions:29 pseudo-versions:227
+baseline,8,1792,2048,0,pseudo-versions:256
+baseline,9,2016,2272,0,pseudo-versions:256
+baseline,10,2240,2496,0,pseudo-versions:185 major-version-suffixes:71
+baseline,11,2464,2720,0,major-version-suffixes:256
+baseline,12,2688,2944,0,major-version-suffixes:256
+baseline,13,2912,3168,0,major-version-suffixes:60 resolve-pkg-mod:196
+baseline,14,3136,3392,0,resolve-pkg-mod:256
+baseline,15,3360,3616,0,resolve-pkg-mod:256
+baseline,16,3584,3840,0,resolve-pkg-mod:141 go-mod-file:115
+baseline,17,3808,4064,0,go-mod-file:256
+baseline,18,4032,4288,0,go-mod-file:79 go-mod-file-lexical:177
+baseline,19,4256,4512,0,go-mod-file-lexical:252 go-mod-file-ident:4
+baseline,20,4480,4736,0,go-mod-file-lexical:28 go-mod-file-ident:228
+baseline,21,4704,4960,0,go-mod-file-ident:256
+baseline,22,4928,5184,0,go-mod-file-ident:152 go-mod-file-grammar:104
+baseline,23,5152,5408,0,go-mod-file-grammar:78 go-mod-file-module:64 go-mod-file-module-deprecation:114
+baseline,24,5376,5632,0,go-mod-file-module-deprecation:245 go-mod-file-go:11
+baseline,25,5600,5856,0,go-mod-file-module-deprecation:21 go-mod-file-go:235
+baseline,26,5824,6080,0,go-mod-file-go:256
+baseline,27,6048,6304,0,go-mod-file-go:256
+baseline,28,6272,6528,0,go-mod-file-go:104 go-mod-file-toolchain:152
+baseline,29,6496,6752,0,go-mod-file-toolchain:73 go-mod-file-godebug:183
+baseline,30,6720,6976,0,go-mod-file-godebug:93 go-mod-file-require:163
+baseline,31,6944,7200,0,go-mod-file-require:242 go-mod-file-tool:14
+baseline,32,7168,7424,0,go-mod-file-require:18 go-mod-file-tool:201 go-mod-file-ignore:37
+baseline,33,7392,7648,0,go-mod-file-ignore:182 go-mod-file-exclude:74
+baseline,34,7616,7872,0,go-mod-file-exclude:256
+baseline,35,7840,8096,0,go-mod-file-exclude:46 go-mod-file-replace:210
+baseline,36,8064,8320,0,go-mod-file-replace:256
+baseline,37,8288,8544,0,go-mod-file-replace:183 go-mod-file-retract:73
+baseline,38,8512,8768,0,go-mod-file-retract:256
+baseline,39,8736,8992,0,go-mod-file-retract:256
+baseline,40,8960,9216,0,go-mod-file-retract:256
+baseline,41,9184,9440,0,go-mod-file-retract:256
+baseline,42,9408,9664,0,go-mod-file-retract:142 go-mod-file-updates:114
+baseline,43,9632,9888,0,go-mod-file-updates:256
+baseline,44,9856,10112,0,go-mod-file-updates:256
+baseline,45,10080,10336,0,go-mod-file-updates:120 minimal-version-selection:136
+baseline,46,10304,10560,0,minimal-version-selection:256
+baseline,47,10528,10784,0,minimal-version-selection:125 mvs-replace:131
+baseline,48,10752,11008,0,mvs-replace:56 mvs-exclude:112 mvs-upgrade:88
+baseline,49,10976,11232,0,mvs-upgrade:148 mvs-downgrade:108
+baseline,50,11200,11456,0,mvs-downgrade:155 graph-pruning:101
+baseline,51,11424,11680,0,graph-pruning:256
+baseline,52,11648,11904,0,graph-pruning:256
+baseline,53,11872,12128,0,graph-pruning:40 lazy-loading:213 workspaces:3
+baseline,54,12096,12352,0,lazy-loading:29 workspaces:227
+baseline,55,12320,12576,0,workspaces:116 go-work-file:140
+baseline,56,12544,12800,0,go-work-file:256
+baseline,57,12768,13024,0,go-work-file:148 go-work-file-lexical:25 go-work-file-grammar:83
+baseline,58,12992,13248,0,go-work-file-grammar:97 go-work-file-go:155 go-work-file-toolchain:4
+baseline,59,13216,13472,0,go-work-file-go:28 go-work-file-toolchain:110 go-work-file-godebug:66 go-work-file-use:52
+baseline,60,13440,13696,0,go-work-file-use:146 go-work-file-replace:110
+baseline,61,13664,13920,0,go-work-file-replace:215 non-module-compat:41
+baseline,62,13888,14144,0,non-module-compat:244 incompatible-versions:12
+baseline,63,14112,14368,0,non-module-compat:20 incompatible-versions:236
+baseline,64,14336,14592,0,incompatible-versions:256
+baseline,65,14560,14816,0,incompatible-versions:116 minimal-module-compatibility:140
+baseline,66,14784,15040,0,minimal-module-compatibility:256
+baseline,67,15008,15264,0,minimal-module-compatibility:256
+baseline,68,15232,15488,0,minimal-module-compatibility:110 mod-commands:146
+baseline,69,15456,15712,0,mod-commands:256
+baseline,70,15680,15936,0,mod-commands:45 build-commands:211
+baseline,71,15904,16160,0,build-commands:256
+baseline,72,16128,16384,0,build-commands:111 vendoring:145
+baseline,73,16352,16608,0,vendoring:256
+baseline,74,16576,16832,0,vendoring:177 go-get:79
+baseline,75,16800,17056,0,go-get:256
+baseline,76,17024,17280,0,go-get:256
+baseline,77,17248,17504,0,go-get:256
+baseline,78,17472,17728,0,go-get:256
+baseline,79,17696,17952,0,go-get:256
+baseline,80,17920,18176,0,go-get:256
+baseline,81,18144,18400,0,go-get:156 go-install:100
+baseline,82,18368,18624,0,go-install:256
+baseline,83,18592,18848,0,go-install:256
+baseline,84,18816,19072,0,go-install:195 go-tool:61
+baseline,85,19040,19296,0,go-tool:95 go-list-m:161
+baseline,86,19264,19520,0,go-list-m:256
+baseline,87,19488,19744,0,go-list-m:256
+baseline,88,19712,19968,0,go-list-m:256
+baseline,89,19936,20192,0,go-list-m:194 go-mod-download:62
+baseline,90,20160,20416,0,go-mod-download:256
+baseline,91,20384,20640,0,go-mod-download:222 go-mod-edit:34
+baseline,92,20608,20864,0,go-mod-edit:256
+baseline,93,20832,21088,0,go-mod-edit:256
+baseline,94,21056,21312,0,go-mod-edit:256
+baseline,95,21280,21536,0,go-mod-edit:256
+baseline,96,21504,21760,0,go-mod-edit:256
+baseline,97,21728,21984,0,go-mod-edit:78 go-mod-graph:178
+baseline,98,21952,22208,0,go-mod-graph:189 go-mod-init:67
+baseline,99,22176,22432,0,go-mod-init:100 go-mod-tidy:156
+baseline,100,22400,22656,0,go-mod-tidy:256
+baseline,101,22624,22880,0,go-mod-tidy:256
+baseline,102,22848,23104,0,go-mod-tidy:75 go-mod-vendor:181
+baseline,103,23072,23328,0,go-mod-vendor:256
+baseline,104,23296,23552,0,go-mod-vendor:41 go-mod-verify:215
+baseline,105,23520,23776,0,go-mod-verify:170 go-mod-why:86
+baseline,106,23744,24000,0,go-mod-why:256
+baseline,107,23968,24224,0,go-mod-why:94 go-version-m:162
+baseline,108,24192,24448,0,go-version-m:256
+baseline,109,24416,24672,0,go-version-m:256
+baseline,110,24640,24896,0,go-version-m:118 go-clean-modcache:138
+baseline,111,24864,25120,0,go-clean-modcache:165 version-queries:91
+baseline,112,25088,25344,0,version-queries:256
+baseline,113,25312,25568,0,version-queries:256
+baseline,114,25536,25792,0,version-queries:210 commands-outside:46
+baseline,115,25760,26016,0,commands-outside:256
+baseline,116,25984,26240,0,commands-outside:55 go-work-init:108 go-work-edit:93
+baseline,117,26208,26464,0,go-work-edit:256
+baseline,118,26432,26688,0,go-work-edit:220 go-work-use:36
+baseline,119,26656,26912,0,go-work-use:123 go-work-sync:133
+baseline,120,26880,27136,0,go-work-sync:72 module-proxy:4 goproxy-protocol:180
+baseline,121,27104,27360,0,goproxy-protocol:256
+baseline,122,27328,27584,0,goproxy-protocol:256
+baseline,123,27552,27808,0,goproxy-protocol:256
+baseline,124,27776,28032,0,goproxy-protocol:256
+baseline,125,28000,28256,0,goproxy-protocol:256
+baseline,126,28224,28480,0,goproxy-protocol:74 communicating-with-proxies:182
+baseline,127,28448,28704,0,communicating-with-proxies:256
+baseline,128,28672,28928,0,communicating-with-proxies:256
+baseline,129,28896,29152,0,communicating-with-proxies:256
+baseline,130,29120,29376,0,communicating-with-proxies:256
+baseline,131,29344,29600,0,communicating-with-proxies:256
+baseline,132,29568,29824,0,communicating-with-proxies:235 serving-from-proxy:21
+baseline,133,29792,30048,0,communicating-with-proxies:11 serving-from-proxy:245
+baseline,134,30016,30272,0,serving-from-proxy:166 vcs:90
+baseline,135,30240,30496,0,vcs:112 vcs-find:144
+baseline,136,30464,30720,0,vcs-find:256
+baseline,137,30688,30944,0,vcs-find:256
+baseline,138,30912,31168,0,vcs-find:256
+baseline,139,31136,31392,0,vcs-find:256
+baseline,140,31360,31616,0,vcs-find:63 vcs-version:193
+baseline,141,31584,31840,0,vcs-version:256
+baseline,142,31808,32064,0,vcs-version:113 vcs-pseudo:143
+baseline,143,32032,32288,0,vcs-pseudo:125 vcs-branch:131
+baseline,144,32256,32512,0,vcs-branch:136 vcs-dir:120
+baseline,145,32480,32736,0,vcs-dir:256
+baseline,146,32704,32960,0,vcs-dir:256
+baseline,147,32928,33184,0,vcs-dir:190 vcs-license:66
+baseline,148,33152,33408,0,vcs-license:179 vcs-govcs:77
+baseline,149,33376,33632,0,vcs-govcs:256
+baseline,150,33600,33856,0,vcs-govcs:256
+baseline,151,33824,34080,0,vcs-govcs:256
+baseline,152,34048,34304,0,vcs-govcs:84 zip-files:172
+baseline,153,34272,34528,0,zip-files:49 zip-path-size-constraints:207
+baseline,154,34496,34752,0,zip-path-size-constraints:256
+baseline,155,34720,34976,0,zip-path-size-constraints:256
+baseline,156,34944,35200,0,zip-path-size-constraints:36 private-modules:220
+baseline,157,35168,35424,0,private-modules:159 private-module-proxy-all:97
+baseline,158,35392,35648,0,private-module-proxy-all:201 private-module-proxy-private:55
+baseline,159,35616,35872,0,private-module-proxy-private:256
+baseline,160,35840,36096,0,private-module-proxy-private:77 private-module-proxy-direct:179
+baseline,161,36064,36320,0,private-module-proxy-direct:256
+baseline,162,36288,36544,0,private-module-proxy-direct:77 private-module-proxy-auth:179
+baseline,163,36512,36768,0,private-module-proxy-auth:247 private-module-repo-auth:9
+baseline,164,36736,36992,0,private-module-proxy-auth:23 private-module-repo-auth:233
+baseline,165,36960,37216,0,private-module-repo-auth:113 private-module-privacy:143
+baseline,166,37184,37440,0,private-module-privacy:256
+baseline,167,37408,37664,0,private-module-privacy:256
+baseline,168,37632,37888,0,private-module-privacy:256
+baseline,169,37856,38112,0,private-module-privacy:150 module-cache:106
+baseline,170,38080,38336,0,module-cache:256
+baseline,171,38304,38560,0,module-cache:256
+baseline,172,38528,38784,0,module-cache:256
+baseline,173,38752,39008,0,module-cache:147 authenticating:109
+baseline,174,38976,39232,0,authenticating:256
+baseline,175,39200,39456,0,authenticating:168 go-sum-files:88
+baseline,176,39424,39680,0,go-sum-files:256
+baseline,177,39648,39904,0,go-sum-files:105 checksum-database:151
+baseline,178,39872,40128,0,checksum-database:256
+baseline,179,40096,40352,0,checksum-database:256
+baseline,180,40320,40576,0,checksum-database:256
+baseline,181,40544,40800,0,checksum-database:256
+baseline,182,40768,41024,0,checksum-database:256
+baseline,183,40992,41248,0,checksum-database:154 environment-variables:102
+baseline,184,41216,41472,0,environment-variables:256
+baseline,185,41440,41696,0,environment-variables:256
+baseline,186,41664,41920,0,environment-variables:256
+baseline,187,41888,42144,0,environment-variables:256
+baseline,188,42112,42368,0,environment-variables:256
+baseline,189,42336,42592,0,environment-variables:256
+baseline,190,42560,42816,0,environment-variables:148 glossary:108
+baseline,191,42784,43040,0,glossary:256
+baseline,192,43008,43264,0,glossary:256
+baseline,193,43232,43488,0,glossary:256
+baseline,194,43456,43712,0,glossary:256
+baseline,195,43680,43936,0,glossary:256
+baseline,196,43904,44160,0,glossary:256
+baseline,197,44128,44384,0,glossary:256
+baseline,198,44352,44504,0,glossary:152
+structure_aware,0,0,63,0,introduction:63
+structure_aware,1,63,256,0,modules-overview:193
+structure_aware,2,256,505,7,module-path:249
+structure_aware,3,473,719,10,module-path:246
+structure_aware,4,687,846,10,module-path:159
+structure_aware,5,846,1095,7,versions:249
+structure_aware,6,1063,1310,9,versions:247
+structure_aware,7,1278,1525,9,versions:247
+structure_aware,8,1493,1597,9,versions:104
+structure_aware,9,1597,1846,7,pseudo-versions:249
+structure_aware,10,1814,2059,11,pseudo-versions:245
+structure_aware,11,2027,2272,11,pseudo-versions:245
+structure_aware,12,2240,2425,11,pseudo-versions:185
+structure_aware,13,2425,2674,7,major-version-suffixes:249
+structure_aware,14,2642,2886,12,major-version-suffixes:244
+structure_aware,15,2854,2972,12,major-version-suffixes:118
+structure_aware,16,2972,3221,7,resolve-pkg-mod:249
+structure_aware,17,3189,3431,14,resolve-pkg-mod:242
+structure_aware,18,3399,3641,14,resolve-pkg-mod:242
+structure_aware,19,3609,3725,14,resolve-pkg-mod:116
+structure_aware,20,3725,3981,0,go-mod-file:256
+structure_aware,21,3949,4111,5,go-mod-file:162
+structure_aware,22,4111,4362,5,go-mod-file-lexical:251
+structure_aware,23,4330,4508,9,go-mod-file-lexical:178
+structure_aware,24,4508,4759,5,go-mod-file-ident:251
+structure_aware,25,4727,4973,10,go-mod-file-ident:246
+structure_aware,26,4941,5080,10,go-mod-file-ident:139
+structure_aware,27,5080,5230,5,go-mod-file-grammar:150
+structure_aware,28,5230,5294,5,go-mod-file-module:64
+structure_aware,29,5294,5542,8,go-mod-file-module-deprecation:248
+structure_aware,30,5510,5621,12,go-mod-file-module-deprecation:111
+structure_aware,31,5621,5872,5,go-mod-file-go:251
+structure_aware,32,5840,6088,8,go-mod-file-go:248
+structure_aware,33,6056,6304,8,go-mod-file-go:248
+structure_aware,34,6272,6376,8,go-mod-file-go:104
+structure_aware,35,6376,6569,5,go-mod-file-toolchain:193
+structure_aware,36,6569,6813,5,go-mod-file-godebug:244
+structure_aware,37,6813,7064,5,go-mod-file-require:251
+structure_aware,38,7032,7186,8,go-mod-file-require:154
+structure_aware,39,7186,7387,5,go-mod-file-tool:201
+structure_aware,40,7387,7574,5,go-mod-file-ignore:187
+structure_aware,41,7574,7825,5,go-mod-file-exclude:251
+structure_aware,42,7793,7886,8,go-mod-file-exclude:93
+structure_aware,43,7886,8137,5,go-mod-file-replace:251
+structure_aware,44,8105,8353,8,go-mod-file-replace:248
+structure_aware,45,8321,8471,8,go-mod-file-replace:150
+structure_aware,46,8471,8722,5,go-mod-file-retract:251
+structure_aware,47,8690,8936,10,go-mod-file-retract:246
+structure_aware,48,8904,9150,10,go-mod-file-retract:246
+structure_aware,49,9118,9364,10,go-mod-file-retract:246
+structure_aware,50,9332,9550,10,go-mod-file-retract:218
+structure_aware,51,9550,9801,5,go-mod-file-updates:251
+structure_aware,52,9769,10017,8,go-mod-file-updates:248
+structure_aware,53,9985,10200,8,go-mod-file-updates:215
+structure_aware,54,10200,10456,0,minimal-version-selection:256
+structure_aware,55,10424,10653,8,minimal-version-selection:229
+structure_aware,56,10653,10808,8,mvs-replace:155
+structure_aware,57,10808,10920,8,mvs-exclude:112
+structure_aware,58,10920,11124,8,mvs-upgrade:204
+structure_aware,59,11124,11355,8,mvs-downgrade:231
+structure_aware,60,11355,11611,0,graph-pruning:256
+structure_aware,61,11579,11829,6,graph-pruning:250
+structure_aware,62,11797,11912,6,graph-pruning:115
+structure_aware,63,11912,12125,6,lazy-loading:213
+structure_aware,64,12125,12381,0,workspaces:256
+structure_aware,65,12349,12436,4,workspaces:87
+structure_aware,66,12436,12688,4,go-work-file:252
+structure_aware,67,12656,12903,9,go-work-file:247
+structure_aware,68,12871,12916,9,go-work-file:45
+structure_aware,69,12916,12941,4,go-work-file-lexical:25
+structure_aware,70,12941,13089,4,go-work-file-grammar:148
+structure_aware,71,13089,13244,4,go-work-file-go:155
+structure_aware,72,13244,13354,4,go-work-file-toolchain:110
+structure_aware,73,13354,13420,4,go-work-file-godebug:66
+structure_aware,74,13420,13586,4,go-work-file-use:166
+structure_aware,75,13586,13838,4,go-work-file-replace:252
+structure_aware,76,13806,13879,7,go-work-file-replace:73
+structure_aware,77,13879,14132,0,non-module-compat:253
+structure_aware,78,14132,14378,10,incompatible-versions:246
+structure_aware,79,14346,14588,14,incompatible-versions:242
+structure_aware,80,14556,14676,14,incompatible-versions:120
+structure_aware,81,14676,14922,10,minimal-module-compatibility:246
+structure_aware,82,14890,15132,14,minimal-module-compatibility:242
+structure_aware,83,15100,15342,14,minimal-module-compatibility:242
+structure_aware,84,15342,15598,0,mod-commands:256
+structure_aware,85,15566,15725,5,mod-commands:159
+structure_aware,86,15725,15976,5,build-commands:251
+structure_aware,87,15944,16192,8,build-commands:248
+structure_aware,88,16160,16239,8,build-commands:79
+structure_aware,89,16239,16490,5,vendoring:251
+structure_aware,90,16458,16706,8,vendoring:248
+structure_aware,91,16674,16753,8,vendoring:79
+structure_aware,92,16753,17004,5,go-get:251
+structure_aware,93,16972,17220,8,go-get:248
+structure_aware,94,17188,17436,8,go-get:248
+structure_aware,95,17404,17652,8,go-get:248
+structure_aware,96,17620,17868,8,go-get:248
+structure_aware,97,17836,18084,8,go-get:248
+structure_aware,98,18052,18300,8,go-get:248
+structure_aware,99,18300,18551,5,go-install:251
+structure_aware,100,18519,18767,8,go-install:248
+structure_aware,101,18735,18983,8,go-install:248
+structure_aware,102,18951,19011,8,go-install:60
+structure_aware,103,19011,19135,5,go-tool:124
+structure_aware,104,19135,19386,5,go-list-m:251
+structure_aware,105,19354,19600,10,go-list-m:246
+structure_aware,106,19568,19814,10,go-list-m:246
+structure_aware,107,19782,20028,10,go-list-m:246
+structure_aware,108,19996,20130,10,go-list-m:134
+structure_aware,109,20130,20381,5,go-mod-download:251
+structure_aware,110,20349,20596,9,go-mod-download:247
+structure_aware,111,20564,20606,9,go-mod-download:42
+structure_aware,112,20606,20857,5,go-mod-edit:251
+structure_aware,113,20825,21072,9,go-mod-edit:247
+structure_aware,114,21040,21287,9,go-mod-edit:247
+structure_aware,115,21255,21502,9,go-mod-edit:247
+structure_aware,116,21470,21717,9,go-mod-edit:247
+structure_aware,117,21685,21806,9,go-mod-edit:121
+structure_aware,118,21806,22057,5,go-mod-graph:251
+structure_aware,119,22025,22141,9,go-mod-graph:116
+structure_aware,120,22141,22276,5,go-mod-init:135
+structure_aware,121,22276,22527,5,go-mod-tidy:251
+structure_aware,122,22495,22742,9,go-mod-tidy:247
+structure_aware,123,22710,22923,9,go-mod-tidy:213
+structure_aware,124,22923,23174,5,go-mod-vendor:251
+structure_aware,125,23142,23337,9,go-mod-vendor:195
+structure_aware,126,23337,23588,5,go-mod-verify:251
+structure_aware,127,23556,23690,9,go-mod-verify:134
+structure_aware,128,23690,23941,5,go-mod-why:251
+structure_aware,129,23909,24062,9,go-mod-why:153
+structure_aware,130,24062,24313,5,go-version-m:251
+structure_aware,131,24281,24527,10,go-version-m:246
+structure_aware,132,24495,24741,10,go-version-m:246
+structure_aware,133,24709,24758,10,go-version-m:49
+structure_aware,134,24758,25009,5,go-clean-modcache:251
+structure_aware,135,24977,25029,12,go-clean-modcache:52
+structure_aware,136,25029,25280,5,version-queries:251
+structure_aware,137,25248,25495,9,version-queries:247
+structure_aware,138,25463,25710,9,version-queries:247
+structure_aware,139,25678,25746,9,version-queries:68
+structure_aware,140,25746,25997,5,commands-outside:251
+structure_aware,141,25965,26039,11,commands-outside:74
+structure_aware,142,26039,26147,5,go-work-init:108
+structure_aware,143,26147,26398,5,go-work-edit:251
+structure_aware,144,26366,26613,9,go-work-edit:247
+structure_aware,145,26581,26652,9,go-work-edit:71
+structure_aware,146,26652,26779,5,go-work-use:127
+structure_aware,147,26779,26952,5,go-work-sync:173
+structure_aware,148,26952,26956,0,module-proxy:4
+structure_aware,149,26956,27207,5,goproxy-protocol:251
+structure_aware,150,27175,27421,10,goproxy-protocol:246
+structure_aware,151,27389,27635,10,goproxy-protocol:246
+structure_aware,152,27603,27849,10,goproxy-protocol:246
+structure_aware,153,27817,28063,10,goproxy-protocol:246
+structure_aware,154,28031,28277,10,goproxy-protocol:246
+structure_aware,155,28245,28298,10,goproxy-protocol:53
+structure_aware,156,28298,28549,5,communicating-with-proxies:251
+structure_aware,157,28517,28762,11,communicating-with-proxies:245
+structure_aware,158,28730,28975,11,communicating-with-proxies:245
+structure_aware,159,28943,29188,11,communicating-with-proxies:245
+structure_aware,160,29156,29401,11,communicating-with-proxies:245
+structure_aware,161,29369,29614,11,communicating-with-proxies:245
+structure_aware,162,29582,29803,11,communicating-with-proxies:221
+structure_aware,163,29803,30054,5,serving-from-proxy:251
+structure_aware,164,30022,30182,12,serving-from-proxy:160
+structure_aware,165,30182,30352,0,vcs:170
+structure_aware,166,30352,30604,4,vcs-find:252
+structure_aware,167,30572,30816,12,vcs-find:244
+structure_aware,168,30784,31028,12,vcs-find:244
+structure_aware,169,30996,31240,12,vcs-find:244
+structure_aware,170,31208,31423,12,vcs-find:215
+structure_aware,171,31423,31675,4,vcs-version:252
+structure_aware,172,31643,31890,9,vcs-version:247
+structure_aware,173,31858,31921,9,vcs-version:63
+structure_aware,174,31921,32157,4,vcs-pseudo:236
+structure_aware,175,32157,32392,4,vcs-branch:235
+structure_aware,176,32392,32644,4,vcs-dir:252
+structure_aware,177,32612,32857,11,vcs-dir:245
+structure_aware,178,32825,33070,11,vcs-dir:245
+structure_aware,179,33038,33118,11,vcs-dir:80
+structure_aware,180,33118,33331,4,vcs-license:213
+structure_aware,181,33331,33583,4,vcs-govcs:252
+structure_aware,182,33551,33795,12,vcs-govcs:244
+structure_aware,183,33763,34007,12,vcs-govcs:244
+structure_aware,184,33975,34132,12,vcs-govcs:157
+structure_aware,185,34132,34321,0,zip-files:189
+structure_aware,186,34321,34573,4,zip-path-size-constraints:252
+structure_aware,187,34541,34787,10,zip-path-size-constraints:246
+structure_aware,188,34755,34980,10,zip-path-size-constraints:225
+structure_aware,189,34980,35236,0,private-modules:256
+structure_aware,190,35204,35327,3,private-modules:123
+structure_aware,191,35327,35580,3,private-module-proxy-all:253
+structure_aware,192,35548,35593,9,private-module-proxy-all:45
+structure_aware,193,35593,35846,3,private-module-proxy-private:253
+structure_aware,194,35814,35917,9,private-module-proxy-private:103
+structure_aware,195,35917,36170,3,private-module-proxy-direct:253
+structure_aware,196,36138,36365,9,private-module-proxy-direct:227
+structure_aware,197,36365,36618,3,private-module-proxy-auth:253
+structure_aware,198,36586,36759,11,private-module-proxy-auth:173
+structure_aware,199,36759,37012,3,private-module-repo-auth:253
+structure_aware,200,36980,37073,12,private-module-repo-auth:93
+structure_aware,201,37073,37326,3,private-module-privacy:253
+structure_aware,202,37294,37545,5,private-module-privacy:251
+structure_aware,203,37513,37764,5,private-module-privacy:251
+structure_aware,204,37732,37983,5,private-module-privacy:251
+structure_aware,205,37951,38006,5,private-module-privacy:55
+structure_aware,206,38006,38262,0,module-cache:256
+structure_aware,207,38230,38483,3,module-cache:253
+structure_aware,208,38451,38704,3,module-cache:253
+structure_aware,209,38672,38899,3,module-cache:227
+structure_aware,210,38899,39155,0,authenticating:256
+structure_aware,211,39123,39368,4,authenticating:245
+structure_aware,212,39368,39620,4,go-sum-files:252
+structure_aware,213,39588,39753,9,go-sum-files:165
+structure_aware,214,39753,40005,4,checksum-database:252
+structure_aware,215,39973,40221,8,checksum-database:248
+structure_aware,216,40189,40437,8,checksum-database:248
+structure_aware,217,40405,40653,8,checksum-database:248
+structure_aware,218,40621,40869,8,checksum-database:248
+structure_aware,219,40837,41085,8,checksum-database:248
+structure_aware,220,41053,41146,8,checksum-database:93
+structure_aware,221,41146,41402,0,environment-variables:256
+structure_aware,222,41370,41623,3,environment-variables:253
+structure_aware,223,41591,41844,3,environment-variables:253
+structure_aware,224,41812,42065,3,environment-variables:253
+structure_aware,225,42033,42286,3,environment-variables:253
+structure_aware,226,42254,42507,3,environment-variables:253
+structure_aware,227,42475,42708,3,environment-variables:233
+structure_aware,228,42708,42964,0,glossary:256
+structure_aware,229,42932,43185,3,glossary:253
+structure_aware,230,43153,43406,3,glossary:253
+structure_aware,231,43374,43627,3,glossary:253
+structure_aware,232,43595,43848,3,glossary:253
+structure_aware,233,43816,44069,3,glossary:253
+structure_aware,234,44037,44290,3,glossary:253
+structure_aware,235,44258,44504,3,glossary:246

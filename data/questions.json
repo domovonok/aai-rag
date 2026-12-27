@@ -1,0 +1,327 @@
+[
+  {
+    "id": "L01",
+    "type": "local",
+    "question": "A Git commit was authored on Monday and committed on Friday. Which timestamp goes into its Go pseudo-version, and in what time zone?",
+    "relevant_sections": [
+      "pseudo-versions"
+    ],
+    "rationale": "The timestamp component uses the Git commit time in UTC, so the author date does not determine it."
+  },
+  {
+    "id": "L02",
+    "type": "local",
+    "question": "I want to mark my whole module as deprecated. Where in go.mod can I put the notice, and does capitalization matter?",
+    "relevant_sections": [
+      "go-mod-file-module-deprecation"
+    ],
+    "rationale": "The section specifies the case-sensitive Deprecated: marker and the two valid comment positions next to the module directive."
+  },
+  {
+    "id": "L03",
+    "type": "local",
+    "question": "My module has both static/ and web/static/. How does changing 'ignore static' to 'ignore ./static' in go.mod affect package matching?",
+    "relevant_sections": [
+      "go-mod-file-ignore"
+    ],
+    "rationale": "The ./ prefix anchors the ignored path to the module root, while the bare directory name matches at any depth."
+  },
+  {
+    "id": "L04",
+    "type": "local",
+    "question": "If go.work contains 'use ./app' and app/tools has its own go.mod, does the workspace automatically include that nested module?",
+    "relevant_sections": [
+      "go-work-file-use"
+    ],
+    "rationale": "A use directive adds only the specified module, so the nested module needs its own entry."
+  },
+  {
+    "id": "L05",
+    "type": "local",
+    "question": "Which Go command shows the shortest chain of package imports that brings an unexpected dependency into my project?",
+    "relevant_sections": [
+      "go-mod-why"
+    ],
+    "rationale": "The go mod why command traces a shortest path from the main module through the package import graph."
+  },
+  {
+    "id": "L06",
+    "type": "local",
+    "question": "The only published versions of a dependency are v1.8.0 and v1.9.0-rc.1. Which one will @latest select and why?",
+    "relevant_sections": [
+      "version-queries"
+    ],
+    "rationale": "The latest query prefers a release such as v1.8.0 even when a higher pre-release is available."
+  },
+  {
+    "id": "L07",
+    "type": "local",
+    "question": "A module lives in a subdirectory with no license file of its own. Will Go copy the repository's root LICENSE.txt into the module archive?",
+    "relevant_sections": [
+      "vcs-license"
+    ],
+    "rationale": "Go copies a root file named exactly LICENSE in this situation, so the .txt extension disqualifies it."
+  },
+  {
+    "id": "L08",
+    "type": "local",
+    "question": "My module zip is 80 MiB but expands to 600 MiB. Is it within Go's size limits?",
+    "relevant_sections": [
+      "zip-path-size-constraints"
+    ],
+    "rationale": "The 500 MiB limit applies separately to the archive and the sum of its uncompressed file sizes."
+  },
+  {
+    "id": "L09",
+    "type": "local",
+    "question": "Our private module proxy serves two teams under different URL paths on the same host. Can a .netrc file assign a different login to each path?",
+    "relevant_sections": [
+      "private-module-proxy-auth"
+    ],
+    "rationale": "A .netrc machine entry identifies a host and cannot distinguish paths on that host."
+  },
+  {
+    "id": "L10",
+    "type": "local",
+    "question": "Why are there two lines in go.sum for the same dependency version, one with a /go.mod suffix and one without?",
+    "relevant_sections": [
+      "go-sum-files"
+    ],
+    "rationale": "The suffixed entry covers only the go.mod file, while the other entry covers the files in the module zip."
+  },
+  {
+    "id": "H01",
+    "type": "hierarchical",
+    "question": "I maintain a stable v1 module at example.com/lib. How should adding a compatible feature versus removing a public package affect the release number and the import paths of the remaining packages?",
+    "relevant_sections": [
+      "modules-overview"
+    ],
+    "supporting_sections": [
+      "versions",
+      "major-version-suffixes"
+    ],
+    "rationale": "The release numbering rules and the import compatibility rule together explain when a new major path is needed."
+  },
+  {
+    "id": "H02",
+    "type": "hierarchical",
+    "question": "Which directives in my main module's go.mod set a minimum dependency version, rule out a broken release and let me test a local fork without changing imports?",
+    "relevant_sections": [
+      "go-mod-file"
+    ],
+    "supporting_sections": [
+      "go-mod-file-require",
+      "go-mod-file-exclude",
+      "go-mod-file-replace"
+    ],
+    "rationale": "The file format gives require, exclude and replace separate roles in configuring the same dependency."
+  },
+  {
+    "id": "H03",
+    "type": "hierarchical",
+    "question": "How does Go choose a build list from competing minimum requirements, and how does the dependency graph change when I request an upgrade versus a downgrade?",
+    "relevant_sections": [
+      "minimal-version-selection"
+    ],
+    "supporting_sections": [
+      "mvs-upgrade",
+      "mvs-downgrade"
+    ],
+    "rationale": "The selection algorithm explains the build list, while the two operations change the graph in different ways."
+  },
+  {
+    "id": "H04",
+    "type": "hierarchical",
+    "question": "In a repository with several local modules, how does Go find the active workspace, decide which directories are main modules and resolve conflicting dependency replacements?",
+    "relevant_sections": [
+      "workspaces"
+    ],
+    "supporting_sections": [
+      "go-work-file-use",
+      "go-work-file-replace"
+    ],
+    "rationale": "Workspace discovery determines which file supplies the use and replace directives for the build."
+  },
+  {
+    "id": "H05",
+    "type": "hierarchical",
+    "question": "How does Go handle the transition from GOPATH in both directions when a module uses an old v2 release with no go.mod and a GOPATH build imports a migrated v2 module with no v2 directory?",
+    "relevant_sections": [
+      "non-module-compat"
+    ],
+    "supporting_sections": [
+      "incompatible-versions",
+      "minimal-module-compatibility"
+    ],
+    "rationale": "The two compatibility mechanisms cover legacy tags in module mode and versioned imports in GOPATH mode."
+  },
+  {
+    "id": "H06",
+    "type": "hierarchical",
+    "question": "When investigating an unexpected dependency in module mode, which Go commands show the versions selected for the build, the edges between module versions and a shortest chain of package imports leading to that dependency?",
+    "relevant_sections": [
+      "mod-commands"
+    ],
+    "supporting_sections": [
+      "go-list-m",
+      "go-mod-graph",
+      "go-mod-why"
+    ],
+    "rationale": "The command reference distinguishes the build list, the module requirement graph and paths through the package import graph."
+  },
+  {
+    "id": "H07",
+    "type": "hierarchical",
+    "question": "We want to distribute a module over HTTP without exposing its source repository. How can its import path direct Go to our proxy, which requests must the proxy handle and when will a build reuse cached files?",
+    "relevant_sections": [
+      "module-proxy"
+    ],
+    "supporting_sections": [
+      "serving-from-proxy",
+      "goproxy-protocol",
+      "communicating-with-proxies"
+    ],
+    "rationale": "The proxy chapter connects server discovery, the HTTP protocol and the client's request sequence."
+  },
+  {
+    "id": "H08",
+    "type": "hierarchical",
+    "question": "When fetching a tagged module directly from a monorepo, how does Go discover the repository URL, pick the right release tag for a submodule and locate its go.mod after checkout?",
+    "relevant_sections": [
+      "vcs"
+    ],
+    "supporting_sections": [
+      "vcs-find",
+      "vcs-version",
+      "vcs-dir"
+    ],
+    "rationale": "Direct downloads require mapping the module path to a repository, the version to a revision and the module to a directory."
+  },
+  {
+    "id": "H09",
+    "type": "hierarchical",
+    "question": "How should a company configure Go for internal dependencies if it proxies every module, proxies only private modules or lets developers fetch private code directly from repositories?",
+    "relevant_sections": [
+      "private-modules"
+    ],
+    "supporting_sections": [
+      "private-module-proxy-all",
+      "private-module-proxy-private",
+      "private-module-proxy-direct"
+    ],
+    "rationale": "The private module settings vary across the three deployment patterns for public and internal dependencies."
+  },
+  {
+    "id": "H10",
+    "type": "hierarchical",
+    "question": "How does Go verify a public dependency on the first download and on later builds, and how can I tell which local records cover its go.mod and which cover the downloaded source?",
+    "relevant_sections": [
+      "authenticating"
+    ],
+    "supporting_sections": [
+      "go-sum-files",
+      "checksum-database"
+    ],
+    "rationale": "The verification process combines the public checksum database with separate go.sum entries for metadata and source archives."
+  },
+  {
+    "id": "X01",
+    "type": "cross-reference",
+    "question": "The go mod tidy documentation points to more detail on // indirect entries. For a module targeting Go 1.16, how does the selected version of a transitive dependency determine whether it needs an explicit entry?",
+    "relevant_sections": [
+      "go-mod-file-require"
+    ],
+    "source_section": "go-mod-tidy",
+    "rationale": "The rule for Go 1.16 and earlier compares the selected version with the one implied by other dependencies."
+  },
+  {
+    "id": "X02",
+    "type": "cross-reference",
+    "question": "The go.mod rules refer conflicting replacements to the workspace. Which takes precedence if go.work replaces every version of a module but go.mod replaces only one specific version?",
+    "relevant_sections": [
+      "go-work-file-replace"
+    ],
+    "source_section": "go-mod-file-replace",
+    "rationale": "The workspace rule explicitly gives a wildcard replacement in go.work priority over a version-specific replacement in go.mod."
+  },
+  {
+    "id": "X03",
+    "type": "cross-reference",
+    "question": "The go.work file overview lists several commands for editing a workspace. Which option on the command for adding directories lets me include modules nested anywhere under a directory?",
+    "relevant_sections": [
+      "go-work-use"
+    ],
+    "source_section": "go-work-file",
+    "rationale": "The command description specifies that go work use -r searches for modules recursively."
+  },
+  {
+    "id": "X04",
+    "type": "cross-reference",
+    "question": "The go list -m documentation says that -retracted reveals withdrawn releases. How can the author mark a whole range of versions as withdrawn in one go.mod entry, including both endpoints?",
+    "relevant_sections": [
+      "go-mod-file-retract"
+    ],
+    "source_section": "go-list-m",
+    "rationale": "The directive syntax allows a closed interval with both versions enclosed in square brackets."
+  },
+  {
+    "id": "X05",
+    "type": "cross-reference",
+    "question": "The setup for a private proxy serving all modules suggests a command for fetching missing modules into its cache. How can that command use a previous JSON report to skip unchanged downloads?",
+    "relevant_sections": [
+      "go-mod-download"
+    ],
+    "source_section": "private-module-proxy-all",
+    "rationale": "The -reuse option of go mod download accepts the previous JSON output and marks reused entries."
+  },
+  {
+    "id": "X06",
+    "type": "cross-reference",
+    "question": "The repository checkout procedure checks a pseudo-version against a commit. What form must that version take when no earlier semantic version tag is known, and which Git timestamp goes into it?",
+    "relevant_sections": [
+      "pseudo-versions"
+    ],
+    "source_section": "vcs-pseudo",
+    "rationale": "The format rules specify the vX.0.0 prefix for an unknown base and use the Git commit time in UTC."
+  },
+  {
+    "id": "X07",
+    "type": "cross-reference",
+    "question": "The go tool command refers to tools declared in go.mod. If a tool's package comes from another module, how must I specify the version to run alongside the tool declaration?",
+    "relevant_sections": [
+      "go-mod-file-tool"
+    ],
+    "source_section": "go-tool",
+    "rationale": "The declaration rules require a separate require directive to specify the version of an external tool."
+  },
+  {
+    "id": "X08",
+    "type": "cross-reference",
+    "question": "The advice on sharing a repository's LICENSE across submodules warns that symbolic links are skipped. Under the archive restrictions it points to, how large may an actual LICENSE file be?",
+    "relevant_sections": [
+      "zip-path-size-constraints"
+    ],
+    "source_section": "vcs-license",
+    "rationale": "The archive size rules impose a separate 16 MiB limit on LICENSE files."
+  },
+  {
+    "id": "X09",
+    "type": "cross-reference",
+    "question": "The go get documentation recommends another command for installing programs. When installing two executables together, can their version suffixes differ if both queries resolve to the same release?",
+    "relevant_sections": [
+      "go-install"
+    ],
+    "source_section": "go-get",
+    "rationale": "The installation rules require identical version suffixes even if different queries would select the same release."
+  },
+  {
+    "id": "X10",
+    "type": "cross-reference",
+    "question": "The module path overview describes a /v2 ending for major releases. What exception to that convention applies to gopkg.in paths at v0 and v1?",
+    "relevant_sections": [
+      "major-version-suffixes"
+    ],
+    "source_section": "module-path",
+    "rationale": "The exception for gopkg.in requires a dot-prefixed suffix even at major versions zero and one."
+  }
+]

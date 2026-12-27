@@ -1,0 +1,93 @@
+section_id,parent_id,title,linked_sections
+introduction,,Introduction,
+modules-overview,,"Modules, packages, and versions",go-mod-file
+module-path,modules-overview,Module paths,go-mod-file-ident go-mod-file-module major-version-suffixes vcs-dir vcs-find vcs-version
+versions,modules-overview,Versions,non-module-compat
+pseudo-versions,modules-overview,Pseudo-versions,
+major-version-suffixes,modules-overview,Major version suffixes,non-module-compat
+resolve-pkg-mod,modules-overview,Resolving a package to a module,environment-variables go-get go-mod-file-require go-mod-tidy goproxy-protocol vcs
+go-mod-file,,go.mod files,go-get go-mod-edit go-mod-file-replace go-mod-file-require go-mod-file-updates non-module-compat
+go-mod-file-lexical,go-mod-file,Lexical elements,
+go-mod-file-ident,go-mod-file,Module paths and versions,go-mod-file-updates major-version-suffixes versions
+go-mod-file-grammar,go-mod-file,Grammar,
+go-mod-file-module,go-mod-file,module directive,
+go-mod-file-module-deprecation,go-mod-file-module,Deprecation,go-get go-list-m go-mod-file-exclude go-mod-file-retract version-queries
+go-mod-file-go,go-mod-file,go directive,go-mod-file-require go-mod-vendor graph-pruning lazy-loading minimal-version-selection vendoring
+go-mod-file-toolchain,go-mod-file,toolchain directive,
+go-mod-file-godebug,go-mod-file,godebug directive,
+go-mod-file-require,go-mod-file,require directive,go-mod-file-go graph-pruning lazy-loading minimal-version-selection
+go-mod-file-tool,go-mod-file,tool directive,
+go-mod-file-ignore,go-mod-file,ignore directive,
+go-mod-file-exclude,go-mod-file,exclude directive,go-get go-list-m go-mod-tidy minimal-version-selection
+go-mod-file-replace,go-mod-file,replace directive,go-mod-file-require go-work-file-replace minimal-version-selection
+go-mod-file-retract,go-mod-file,retract directive,go-get go-list-m go-mod-tidy version-queries
+go-mod-file-updates,go-mod-file,Automatic updates,go-get go-mod-tidy
+minimal-version-selection,,Minimal version selection (MVS),go-list-m go-mod-file-exclude go-mod-file-replace go-mod-file-require go-work-file-replace
+mvs-replace,minimal-version-selection,Replacement,go-mod-file-replace
+mvs-exclude,minimal-version-selection,Exclusion,go-mod-file-exclude
+mvs-upgrade,minimal-version-selection,Upgrades,go-get
+mvs-downgrade,minimal-version-selection,Downgrade,go-get
+graph-pruning,,Module graph pruning,go-get go-mod-file-go go-mod-file-require go-mod-tidy go-sum-files minimal-version-selection
+lazy-loading,graph-pruning,Lazy module loading,go-mod-file-replace
+workspaces,,Workspaces,go-work-file minimal-version-selection
+go-work-file,workspaces,go.work files,go-work-edit go-work-init go-work-use
+go-work-file-lexical,workspaces,Lexical elements,go-mod-file-lexical
+go-work-file-grammar,workspaces,Grammar,go-mod-file-lexical
+go-work-file-go,workspaces,go directive,
+go-work-file-toolchain,workspaces,toolchain directive,
+go-work-file-godebug,workspaces,godebug directive,go-mod-file-godebug
+go-work-file-use,workspaces,use directive,
+go-work-file-replace,workspaces,replace directive,
+non-module-compat,,Compatibility with non-module repositories,communicating-with-proxies go-mod-file-module go-mod-file-require vcs
+incompatible-versions,non-module-compat,+incompatible versions,major-version-suffixes minimal-version-selection vcs-version
+minimal-module-compatibility,non-module-compat,Minimal module compatibility,vcs-version
+mod-commands,,Module-aware commands,commands-outside module-cache version-queries
+build-commands,mod-commands,Build commands,go-clean-modcache go-mod-file-go go-mod-file-updates
+vendoring,mod-commands,Vendoring,build-commands go-get go-list-m go-mod-download go-mod-file-go go-mod-tidy go-mod-vendor go-version-m zip-files
+go-get,mod-commands,go get,environment-variables go-install go-list-m go-mod-file go-mod-file-require minimal-version-selection version-queries
+go-install,mod-commands,go install,mod-commands version-queries zip-files
+go-tool,mod-commands,go tool,go-mod-file-tool
+go-list-m,mod-commands,go list -m,go-mod-file-module-deprecation go-mod-file-retract version-queries
+go-mod-download,mod-commands,go mod download,version-queries
+go-mod-edit,mod-commands,go mod edit,go-get go-list-m
+go-mod-graph,mod-commands,go mod graph,go-list-m go-mod-file-go go-mod-why minimal-version-selection
+go-mod-init,mod-commands,go mod init,module-path
+go-mod-tidy,mod-commands,go mod tidy,go-mod-file-go go-mod-file-require graph-pruning lazy-loading version-queries
+go-mod-vendor,mod-commands,go mod vendor,go-list-m go-mod-tidy go-version-m vendoring
+go-mod-verify,mod-commands,go mod verify,authenticating checksum-database go-list-m minimal-version-selection zip-files
+go-mod-why,mod-commands,go mod why,go-mod-file-go go-mod-graph go-mod-vendor
+go-version-m,mod-commands,go version -m,go-mod-file-replace
+go-clean-modcache,mod-commands,go clean -modcache,authenticating go-mod-verify
+version-queries,mod-commands,Version queries,go-get go-list-m go-mod-file-exclude go-mod-file-retract versions
+commands-outside,mod-commands,Module commands outside a module,mod-commands version-queries
+go-work-init,mod-commands,go work init,
+go-work-edit,mod-commands,go work edit,
+go-work-use,mod-commands,go work use,go-work-file-use
+go-work-sync,mod-commands,go work sync,
+module-proxy,,Module proxies,
+goproxy-protocol,module-proxy,GOPROXY protocol,authenticating checksum-database environment-variables go-sum-files private-module-proxy-private versions zip-files
+communicating-with-proxies,module-proxy,Communicating with proxies,authenticating checksum-database environment-variables go-mod-file-module goproxy-protocol resolve-pkg-mod vcs
+serving-from-proxy,module-proxy,Serving modules directly from a proxy,goproxy-protocol vcs vcs-find
+vcs,,Version control systems,communicating-with-proxies environment-variables
+vcs-find,vcs,Finding a repository for a module path,goproxy-protocol serving-from-proxy
+vcs-version,vcs,Mapping versions to commits,authenticating non-module-compat
+vcs-pseudo,vcs,Mapping pseudo-versions to commits,pseudo-versions
+vcs-branch,vcs,Mapping branches and commits to versions,minimal-version-selection pseudo-versions version-queries
+vcs-dir,vcs,Module directories within a repository,authenticating major-version-suffixes module-path non-module-compat zip-path-size-constraints
+vcs-license,vcs,Special case for LICENSE files,authenticating zip-path-size-constraints
+vcs-govcs,vcs,Controlling version control tools with GOVCS,environment-variables goproxy-protocol
+zip-files,,Module zip files,environment-variables go-mod-download
+zip-path-size-constraints,zip-files,File path and size constraints,go-mod-file-ident
+private-modules,,Private modules,environment-variables private-module-privacy
+private-module-proxy-all,private-modules,Private proxy serving all modules,go-mod-download
+private-module-proxy-private,private-modules,Private proxy serving private modules,
+private-module-proxy-direct,private-modules,Direct access to private modules,vcs-find
+private-module-proxy-auth,private-modules,Passing credentials to private proxies,
+private-module-repo-auth,private-modules,Passing credentials to private repositories,private-module-proxy-auth private-module-proxy-direct vcs-find
+private-module-privacy,private-modules,Privacy,authenticating checksum-database goproxy-protocol private-module-proxy-all private-module-proxy-direct private-module-proxy-private vcs
+module-cache,,Module cache,checksum-database environment-variables go-clean-modcache go-mod-verify go-sum-files goproxy-protocol vcs zip-files
+authenticating,,Authenticating modules,checksum-database go-mod-file go-mod-verify go-sum-files module-cache zip-files
+go-sum-files,authenticating,go.sum files,go-mod-file-replace go-mod-tidy minimal-version-selection module-cache
+checksum-database,authenticating,Checksum database,private-modules
+environment-variables,,Environment variables,authenticating go-work-file mod-commands module-cache module-proxy private-module-privacy resolve-pkg-mod vcs-govcs workspaces
+glossary,,Glossary,environment-variables go-mod-file go-mod-file-module-deprecation go-mod-file-retract go-mod-vendor go-work-file goproxy-protocol graph-pruning lazy-loading major-version-suffixes minimal-version-selection module-cache module-path modules-overview non-module-compat vcs vcs-dir vcs-version vendoring versions workspaces
